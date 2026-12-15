@@ -2,24 +2,25 @@
 
 ## Tool Versions
 
-- Git: (check via `git --version`)
-- Node.js: (check via `node --version`)
-- Python: (check via `python --version`)
+- Git: (2.45.2.windows.1)
+- Node.js: (v24.18.0)
+- Python: (3.13.2)
 - VS Code: Installed
 - GitHub Desktop: Installed
-- uv: (check via `uv --version`)
+- uv: (0.7.20)
+- Claude Code: (2.0.61)
 
 ## Checks
 
 | Check | Result | Notes |
 | --- | --- | --- |
 | Check 1: Git and GitHub | PASS | Forked and cloned via GitHub Desktop |
-| Check 2: Python and uv | TODO | To verify |
-| Check 3: Node.js | TODO | To verify |
-| Check 4: Docker | TODO | To verify |
-| Check 5: VS Code extensions | TODO | To verify |
-| Check 6: Claude Code | TODO | To verify |
-| Check 7: Secrets and env | TODO | To verify |
+| Check 2: Python and uv | PASS | python 3.13.2, uv 0.7.20 |
+| Check 3: Node.js | PASS | Node v24.18.0 |
+| Check 4: Docker | PASS |Docker 29.10.2, Qdrant container Up on 6333 |
+| Check 5: VS Code extensions | PASS | python, Pylance, Docker, Jupyter installed |
+| Check 6: Claude Code | PASS| claude code 2.0.61 |
+| Check 7: Secrets and env | PASS | .env in .gitignore, .env.example allowed, no .env file yet |
 
 ## Notes
 
