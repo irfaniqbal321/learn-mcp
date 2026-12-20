@@ -3,9 +3,10 @@
 ## Tool Versions
 
 - Git: (2.45.2.windows.1)
-- Node.js: (v24.18.0)
+- Node.js: (v24.24.0)
+- npm: (11.21.3)
 - Python: (3.13.2)
-- VS Code: Installed
+- VS Code: (1.151.1)
 - GitHub Desktop: Installed
 - uv: (0.7.20)
 - Claude Code: (2.0.61)
